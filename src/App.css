@@ -1,0 +1,50 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+  font-family: Arial, sans-serif;
+}
+
+/* Glassmorphism cards */
+
+.card {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  border: none;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Sidebar Buttons */
+
+.btn-outline-light {
+  border-radius: 15px;
+  padding: 12px;
+}
+
+/* Forms */
+
+.form-control {
+  border-radius: 10px;
+}
+
+/* Tables */
+
+.table {
+  background: white;
+}
+
+/* Notification list */
+
+.list-group-item {
+  border-radius: 10px !important;
+  margin-bottom: 8px;
+}
